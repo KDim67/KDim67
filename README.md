@@ -9,6 +9,7 @@ I build applications and the delivery path around them: containers, pipelines an
 $ kubectl get projects -n koutsompinas
 NAME                    KIND          STATUS         STACK
 boostflow-thesis        Thesis        Graded 10/10   Jenkins, ArgoCD, Kyverno, Vault
+k8s-mcp-gateway         MCP proxy     Active         Go, OPA, Vault, Terraform, Linkerd
 domimorfi               Client site   Live           Astro, Cloudflare Pages, R2
 checkpoint-app          Desktop app   v1.1.5         Electron, SQLite, MCP
 agones-128tick-engine   Game server   v0.1.0         C++20, Agones, Kubernetes
